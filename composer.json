@@ -11,9 +11,11 @@
         }
     },
     "require-dev": {
-        "phpunit/phpunit": "^11"
+        "phpunit/phpunit": "^11",
+        "phpstan/phpstan": "^2.1"
     },
     "scripts": {
-        "test": "phpunit --colors=always"
+        "test": "phpunit --colors=always",
+        "phpstan": "phpstan analyse --memory-limit=1G"
     }
 }
